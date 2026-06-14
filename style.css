@@ -1,0 +1,253 @@
+/* ==========================================================================
+   1. COLOR PALETTE & RESET TOKENS (Brutalist Canvas Setup)
+   ========================================================================== */
+   :root {
+    --bg-white: #ffffff;         
+    --text-black: #111111;       
+    --text-muted-gray: #a0aec0;  
+    --hover-underline: #111111;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-white);
+    color: var(--text-black);
+    line-height: 1.6;
+    padding: 80px 0 120px 0; 
+}
+
+/* ==========================================================================
+   2. SITE MAIN CONTAINER & ASYMMETRIC HEADER
+   ========================================================================== */
+.portfolio-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.header-block {
+    display: flex;
+    align-items: center;
+    margin-bottom: 60px;
+}
+
+.main-title {
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+/* ==========================================================================
+   3. ASYMMETRIC TWO-COLUMN GRID SYSTEM (Fulfills image_5301a9.png Layout)
+   ========================================================================== */
+.grid-section {
+    display: flex;
+    margin-bottom: 50px;
+    width: 100%;
+}
+
+.col-left {
+    width: 20%;
+    padding-top: 2px;
+}
+
+.section-label {
+    color: var(--text-muted-gray);
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.col-right {
+    width: 80%;
+}
+
+/* ==========================================================================
+   4. ABOUT INTERFACE TYPOGRAPHY LINK STRUCTURE
+   ========================================================================== */
+.about-text {
+    font-size: 1.05rem;
+    font-weight: 400;
+    margin-bottom: 16px;
+    color: var(--text-black);
+}
+
+.email-link {
+    color: var(--text-black);
+    text-decoration: none;
+    border-bottom: 1px dotted var(--hover-underline);
+    padding-bottom: 1px;
+    font-weight: 500;
+}
+
+.email-link:hover {
+    border-bottom-style: solid;
+}
+
+.inline-text-link {
+    color: var(--text-black);
+    text-decoration: none;
+    border-bottom: 1px solid var(--text-black);
+    padding-bottom: 1px;
+    transition: opacity 0.2s ease;
+}
+
+.inline-text-link:hover {
+    opacity: 0.6;
+}
+
+/* ==========================================================================
+   5. INLINE EXPERIENCE LINKS (Fulfills image_5301a9.png Specifications)
+   ========================================================================== */
+.experience-row {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 35px;
+    width: 100%;
+}
+
+.experience-row:last-child {
+    margin-bottom: 0;
+}
+
+.company-logo {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 800;
+    font-size: 0.8rem;
+    color: #ffffff;
+    margin-right: 18px;
+    flex-shrink: 0;
+}
+
+.logo-ey { background-color: #111111; color: #ffe600; font-size: 0.9rem; } 
+.logo-dc { background-color: #0043ce; }    
+.academic-logo { background-color: #edf2f7; color: #4a5568; border: 1px solid #e2e8f0; font-size: 0.75rem;}
+.badge-logo { 
+    background-color: #f7fafc; 
+    border: 1px solid #e2e8f0; 
+    font-size: 1.2rem; 
+}
+
+.row-content {
+    flex-grow: 1;
+}
+
+.row-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 2px;
+}
+
+.company-link {
+    color: var(--text-black);
+    text-decoration: none;
+    transition: opacity 0.2s ease;
+}
+
+.company-link:hover {
+    opacity: 0.7; 
+}
+
+.role-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+}
+
+.role-subtitle {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #718096;
+    margin-bottom: 8px;
+}
+
+.meta-date {
+    color: var(--text-muted-gray);
+    font-size: 0.9rem;
+    font-weight: 400;
+    text-align: right;
+}
+
+.role-description {
+    font-size: 0.95rem;
+    color: #4a5568; 
+    margin-top: 6px;
+    position: relative;
+    padding-left: 15px;
+}
+
+.role-description::before {
+    content: "—";
+    position: absolute;
+    left: 0;
+    color: var(--text-muted-gray);
+}
+
+/* ==========================================================================
+   6. MINIMALIST CENTERED FOOTER SYSTEM (Exact image_5301a9.png Clone)
+   ========================================================================== */
+.centered-footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin-top: 80px;
+}
+
+.footer-links-wrap {
+    display: flex;
+    align-items: center;
+    gap: 30px; 
+}
+
+.footer-anchor {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text-black);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: 500;
+    border-bottom: 1px solid var(--text-black); 
+    padding-bottom: 2px;
+}
+
+.footer-anchor:hover {
+    border-bottom-color: transparent;
+}
+
+.footer-separator {
+    color: var(--text-black);
+    font-size: 0.95rem;
+    font-weight: 400;
+    user-select: none; 
+}
+
+/* Mobile Media Queries */
+@media (max-width: 768px) {
+    body {
+        padding: 40px 0 80px 0;
+    }
+    .grid-section {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .col-left, .col-right {
+        width: 100%;
+    }
+    .row-header {
+        flex-direction: column;
+        gap: 2px;
+    }
+    .meta-date {
+        text-align: left;
+    }
+}
